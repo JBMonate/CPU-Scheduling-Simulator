@@ -1,0 +1,25 @@
+Metric,Algorithm,Runs Won (%)
+Average Turnaround Time,FCFS,0.7
+Average Turnaround Time,SRTF,99.3
+Average Turnaround Time,Round Robin,0.0
+Average Waiting Time,FCFS,0.7
+Average Waiting Time,SRTF,99.3
+Average Waiting Time,Round Robin,0.0
+Average Response Time,FCFS,0.0
+Average Response Time,SRTF,26.0
+Average Response Time,Round Robin,74.0
+Audio Response Time,FCFS,0.0
+Audio Response Time,SRTF,99.3
+Audio Response Time,Round Robin,0.7
+Video Response Time,FCFS,0.0
+Video Response Time,SRTF,0.0
+Video Response Time,Round Robin,100.0
+CPU Utilization,FCFS,100.0
+CPU Utilization,SRTF,0.0
+CPU Utilization,Round Robin,0.0
+Throughput Per Cycle,FCFS,100.0
+Throughput Per Cycle,SRTF,0.0
+Throughput Per Cycle,Round Robin,0.0
+Context Switches,FCFS,100.0
+Context Switches,SRTF,0.0
+Context Switches,Round Robin,0.0

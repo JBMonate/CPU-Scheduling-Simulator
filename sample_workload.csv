@@ -1,0 +1,11 @@
+pid,arrival_time,burst_time,priority,time_quantum,profile,remaining_time,start_time,completion_time,waiting_time,response_time,turnaround_time
+P1,0,1,2,2,Audio,1,,,0,0,0
+P2,2,3,1,2,Audio,3,,,0,0,0
+P3,7,16,4,5,Video,16,,,0,0,0
+P4,9,3,1,2,Audio,3,,,0,0,0
+P5,14,22,5,7,Video,22,,,0,0,0
+P6,15,3,2,3,Audio,3,,,0,0,0
+P7,18,1,2,2,Audio,1,,,0,0,0
+P8,19,18,5,7,Video,18,,,0,0,0
+P9,24,16,5,5,Video,16,,,0,0,0
+P10,28,3,2,3,Audio,3,,,0,0,0

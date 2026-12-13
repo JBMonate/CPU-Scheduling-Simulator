@@ -1,0 +1,41 @@
+Metric,Workload Size,Best Algorithm,Best Mean Value
+Average Turnaround Time,10,SRTF,38.3767
+Average Turnaround Time,20,SRTF,64.445
+Average Turnaround Time,30,SRTF,90.4256
+Average Turnaround Time,40,SRTF,113.1292
+Average Turnaround Time,50,SRTF,140.3347
+Average Waiting Time,10,SRTF,26.2667
+Average Waiting Time,20,SRTF,52.24
+Average Waiting Time,30,SRTF,78.3144
+Average Waiting Time,40,SRTF,101.2567
+Average Waiting Time,50,SRTF,128.36
+Average Response Time,10,Round Robin,17.6233
+Average Response Time,20,Round Robin,39.2683
+Average Response Time,30,Round Robin,61.3411
+Average Response Time,40,Round Robin,82.8317
+Average Response Time,50,Round Robin,104.6813
+Audio Response Time,10,SRTF,1.1698
+Audio Response Time,20,SRTF,1.4396
+Audio Response Time,30,SRTF,1.5892
+Audio Response Time,40,SRTF,1.6674
+Audio Response Time,50,SRTF,1.6906
+Video Response Time,10,Round Robin,16.7712
+Video Response Time,20,Round Robin,38.1933
+Video Response Time,30,Round Robin,59.4999
+Video Response Time,40,Round Robin,79.8026
+Video Response Time,50,Round Robin,102.4852
+CPU Utilization,10,FCFS,90.8921
+CPU Utilization,20,FCFS,92.1031
+CPU Utilization,30,FCFS,92.1005
+CPU Utilization,40,FCFS,92.067
+CPU Utilization,50,FCFS,92.1733
+Throughput Per Cycle,10,FCFS,0.0846
+Throughput Per Cycle,20,FCFS,0.0777
+Throughput Per Cycle,30,FCFS,0.0781
+Throughput Per Cycle,40,FCFS,0.0787
+Throughput Per Cycle,50,FCFS,0.0778
+Context Switches,10,FCFS,9.0
+Context Switches,20,FCFS,19.0
+Context Switches,30,FCFS,29.0
+Context Switches,40,FCFS,39.0
+Context Switches,50,FCFS,49.0
